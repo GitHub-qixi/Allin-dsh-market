@@ -1,1 +1,27 @@
-/.plugin-market-cache/
+# 插件市场生成器的缓存和临时文件。发布时保留 index.json 和 icons/。
+.plugin-market-cache/
+*.tmp-[0-9]*-*
+
+# 本地环境变量和 DSH 数据
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+.dsh/
+
+# 本地依赖、日志和临时文件
+node_modules/
+.pnpm-store/
+*.log
+*.tmp
+*.swp
+*~
+
+# 编辑器和操作系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
