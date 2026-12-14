@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "title": "我的插件市场",
+  "plugins": [
+    {
+      "name": "dsh-finance-console",
+      "title": {
+        "en": "Finance console",
+        "zh": "财务操作台"
+      },
+      "description": {
+        "en": "A full-page Finance console in the left sidebar, shown as soon as the app opens. New conversation picks a site account or an app first and then starts a brand-new Conversation; Run, Fill composer, and Open each start their own Conversation too (nothing is reused), and Open also loads the site in the Sidebar browser at once. The instruction never carries the password. Credentials stay in this browser's local storage (plain text, prototype only); do not enter real passwords on a shared machine.",
+        "zh": "左侧栏「财务操作台」整页面板，进入即显示。顶栏「新建对话」先选网站账号或应用，再新建一个对话；应用行的「运行」「填入输入框」与网站行的「打开」同样每次都新建对话（从不复用），打开时会立刻在右侧浏览器开标签。指令不含密码。账号密码仅保存在本机浏览器存储（原型明文），请勿在共享电脑录入真实密码。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpbmFuY2UgY29uc29sZSI+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWM3ZjVjIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cmVjdCB4PSI2LjUiIHk9IjcuNSIgd2lkdGg9IjIzIiBoZWlnaHQ9IjIxIiByeD0iMyIgLz4KICAgIDxwYXRoIGQ9Ik02LjUgMTMuNGgyMyIgc3Ryb2tlLXdpZHRoPSIxLjciIC8+CiAgICA8cmVjdCB4PSIxNC42IiB5PSIyMC4xIiB3aWR0aD0iMTAuMiIgaGVpZ2h0PSI2LjYiIHJ4PSIxLjciIHN0cm9rZS13aWR0aD0iMS45IiAvPgogICAgPHBhdGggZD0iTTE3LjEgMjAuMXYtMS40YTIuNyAyLjcgMCAwIDEgNS40IDB2MS40IiBzdHJva2Utd2lkdGg9IjEuOSIgLz4KICA8L2c+CiAgPGcgZmlsbD0iIzFjN2Y1YyI+CiAgICA8Y2lyY2xlIGN4PSI5LjkiIGN5PSIxMC40NSIgcj0iMS4wNSIgLz4KICAgIDxjaXJjbGUgY3g9IjEzLjIiIGN5PSIxMC40NSIgcj0iMS4wNSIgLz4KICA8L2c+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1797237463,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/GitHub-qixi/Allin-dsh-finance-console",
+            "commit": "b3ab3e5879246f0a0fbc8fe867a57e2167f3e383"
+          }
+        }
+      ]
+    }
+  ]
+}
